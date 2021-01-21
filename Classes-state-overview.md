@@ -1,11 +1,15 @@
-This page provides a list of all classes in the `foundry.js` API file and their current update state for different foundry versions.
-| State key   | Meaning                                                                                          |
-|-------------|--------------------------------------------------------------------------------------------------|
-| reviewed    | This class has been updated and reviewed by the repo owner                                       |
-| in progress | This class is currently being worked on by the repo owner                                        |
-| PR merged   | This class has been updated in a merge request, but not been entirely reviewed by the repo owner |
-| PR started  | There is a pull request started to update these classes                                          |
+This page provides a list of all classes in the `foundry.js` API file and their
+current update state for different foundry versions.
 
+| State key   | Amount | Meaning                                                                                          |
+|-------------|--------|--------------------------------------------------------------------------------------------------|
+| outdated    | 146    | This class has not been updated to the Foundry VTT release                                       |
+| in progress | 1      | This class is currently being worked on by the repo owner                                        |
+| PR started  | 4      | There is a pull request started to update these classes                                          |
+| PR merged   | 22     | This class has been updated in a merge request, but not been entirely reviewed by the repo owner |
+| reviewed    | 29     | This class has been updated and reviewed by the repo owner                                       |
+
+Progress bar: `[#############.....................................] 25.24%`
 
 | Class                        | Superclass                 | 0.7.9       |
 |------------------------------|----------------------------|-------------|
@@ -39,90 +43,90 @@ This page provides a list of all classes in the `foundry.js` API file and their 
 | PlaceableObject              | PIXI.Container             | reviewed    |
 | PlaceablesLayer              | CanvasLayer                | reviewed    |
 | ContextMenu                  |                            | in progress |
-| Dialog                       | Application                |             |
-| Draggable                    |                            |             |
-| DragDrop                     |                            |             |
-| TextEditor                   |                            |             |
-| FilePicker                   | Application                |             |
-| SearchFilter                 |                            |             |
-| FormDataExtended             | FormData                   |             |
-| Notifications                | Application                |             |
-| Tabs                         |                            |             |
-| Sidebar                      | Application                |             |
-| SidebarTab                   | Application                |             |
-| SidebarDirectory             | SidebarTab                 |             |
-| ActorSheet                   | BaseEntitySheet            |             |
-| CombatTrackerConfig          | FormApplication            |             |
-| CombatantConfig              | FormApplication            |             |
-| ActiveEffectConfig           | FormApplication            |             |
-| FolderConfig                 | FormApplication            |             |
-| GridConfig                   | FormApplication            |             |
-| ImagePopout                  | FormApplication            |             |
-| ItemSheet                    | BaseEntitySheet            |             |
-| JournalSheet                 | BaseEntitySheet            |             |
-| MacroConfig                  | BaseEntitySheet            |             |
-| MeasuredTemplateConfig       | FormApplication            |             |
-| PermissionControl            | BaseEntitySheet            |             |
-| PlayerConfig                 | FormApplication            |             |
-| PlaylistConfig               | BaseEntitySheet            |             |
-| PlaylistSoundConfig          | FormApplication            |             |
-| RollTableConfig              | BaseEntitySheet            |             |
-| SceneConfig                  | BaseEntitySheet            |             |
-| EntitySheetConfig            | FormApplication            |             |
-| ChatBubbles                  |                            |             |
-| HeadsUpDisplay               | Application                |             |
-| SceneControls                | Application                |             |
-| Hotbar                       | Application                |             |
-| BasePlaceableHUD             | Application                |             |
-| MainMenu                     | Application                |             |
-| SceneNavigation              | Application                |             |
-| Pause                        | Application                |             |
-| PlayerList                   | Application                |             |
-| AVConfig                     | FormApplication            |             |
-| CameraPopoutAppWrapper       |                            |             |
-| CameraViews                  | Application                |             |
-| DrawingConfig                | FormApplication            |             |
-| DrawingHUD                   | BasePlaceableHUD           |             |
-| LightConfig                  | FormApplication            |             |
-| NoteConfig                   | FormApplication            |             |
-| AmbientSoundConfig           | FormApplication            |             |
-| TileConfig                   | FormApplication            |             |
-| TileHUD                      | BasePlaceableHUD           |             |
-| TokenConfig                  | FormApplication            |             |
-| TokenHUD                     | BasePlaceableHUD           |             |
-| WallConfig                   | FormApplication            |             |
-| EULA                         | Application                |             |
-| InstallPackage               | Application                |             |
-| SetupConfigurationForm       | FormApplication            |             |
-| UpdateNotes                  | Application                |             |
-| UserManagement               | FormApplication            |             |
-| WorldConfig                  | FormApplication            |             |
-| ChatPopout                   | Application                |             |
-| SettingsConfig               | FormApplication            |             |
-| ControlsReference            | Application                |             |
-| InvitationLinks              | Application                |             |
-| ModuleManagement             | FormApplication            |             |
-| PermissionConfig             | FormApplication            |             |
-| ActorDirectory               | SidebarDirectory           |             |
-| ChatLog                      | SidebarTab                 |             |
-| CombatTracker                | SidebarTab                 |             |
-| CompendiumDirectory          | SidebarTab                 |             |
-| ItemDirectory                | SidebarDirectory           |             |
-| JournalDirectory             | SidebarDirectory           |             |
-| MacroDirectory               | SidebarDirectory           |             |
-| PlaylistDirectory            | SidebarDirectory           |             |
-| SceneDirectory               | SidebarDirectory           |             |
-| Settings                     | SidebarTab                 |             |
-| FrameViewer                  | Application                |             |
-| RollTableDirectory           | SidebarDirectory           |             |
-| EntityCollection             | Collection                 |             |
-| Compendium                   | Application                |             |
-| EmbeddedEntity               |                            |             |
+| Dialog                       | Application                | outdated    |
+| Draggable                    |                            | outdated    |
+| DragDrop                     |                            | outdated    |
+| TextEditor                   |                            | outdated    |
+| FilePicker                   | Application                | outdated    |
+| SearchFilter                 |                            | outdated    |
+| FormDataExtended             | FormData                   | outdated    |
+| Notifications                | Application                | outdated    |
+| Tabs                         |                            | outdated    |
+| Sidebar                      | Application                | outdated    |
+| SidebarTab                   | Application                | outdated    |
+| SidebarDirectory             | SidebarTab                 | outdated    |
+| ActorSheet                   | BaseEntitySheet            | outdated    |
+| CombatTrackerConfig          | FormApplication            | outdated    |
+| CombatantConfig              | FormApplication            | outdated    |
+| ActiveEffectConfig           | FormApplication            | outdated    |
+| FolderConfig                 | FormApplication            | outdated    |
+| GridConfig                   | FormApplication            | outdated    |
+| ImagePopout                  | FormApplication            | outdated    |
+| ItemSheet                    | BaseEntitySheet            | outdated    |
+| JournalSheet                 | BaseEntitySheet            | outdated    |
+| MacroConfig                  | BaseEntitySheet            | outdated    |
+| MeasuredTemplateConfig       | FormApplication            | outdated    |
+| PermissionControl            | BaseEntitySheet            | outdated    |
+| PlayerConfig                 | FormApplication            | outdated    |
+| PlaylistConfig               | BaseEntitySheet            | outdated    |
+| PlaylistSoundConfig          | FormApplication            | outdated    |
+| RollTableConfig              | BaseEntitySheet            | outdated    |
+| SceneConfig                  | BaseEntitySheet            | outdated    |
+| EntitySheetConfig            | FormApplication            | outdated    |
+| ChatBubbles                  |                            | outdated    |
+| HeadsUpDisplay               | Application                | outdated    |
+| SceneControls                | Application                | outdated    |
+| Hotbar                       | Application                | outdated    |
+| BasePlaceableHUD             | Application                | outdated    |
+| MainMenu                     | Application                | outdated    |
+| SceneNavigation              | Application                | outdated    |
+| Pause                        | Application                | outdated    |
+| PlayerList                   | Application                | outdated    |
+| AVConfig                     | FormApplication            | outdated    |
+| CameraPopoutAppWrapper       |                            | outdated    |
+| CameraViews                  | Application                | outdated    |
+| DrawingConfig                | FormApplication            | outdated    |
+| DrawingHUD                   | BasePlaceableHUD           | outdated    |
+| LightConfig                  | FormApplication            | outdated    |
+| NoteConfig                   | FormApplication            | outdated    |
+| AmbientSoundConfig           | FormApplication            | outdated    |
+| TileConfig                   | FormApplication            | outdated    |
+| TileHUD                      | BasePlaceableHUD           | outdated    |
+| TokenConfig                  | FormApplication            | outdated    |
+| TokenHUD                     | BasePlaceableHUD           | outdated    |
+| WallConfig                   | FormApplication            | outdated    |
+| EULA                         | Application                | outdated    |
+| InstallPackage               | Application                | outdated    |
+| SetupConfigurationForm       | FormApplication            | outdated    |
+| UpdateNotes                  | Application                | outdated    |
+| UserManagement               | FormApplication            | outdated    |
+| WorldConfig                  | FormApplication            | outdated    |
+| ChatPopout                   | Application                | outdated    |
+| SettingsConfig               | FormApplication            | outdated    |
+| ControlsReference            | Application                | outdated    |
+| InvitationLinks              | Application                | outdated    |
+| ModuleManagement             | FormApplication            | outdated    |
+| PermissionConfig             | FormApplication            | outdated    |
+| ActorDirectory               | SidebarDirectory           | outdated    |
+| ChatLog                      | SidebarTab                 | outdated    |
+| CombatTracker                | SidebarTab                 | outdated    |
+| CompendiumDirectory          | SidebarTab                 | outdated    |
+| ItemDirectory                | SidebarDirectory           | outdated    |
+| JournalDirectory             | SidebarDirectory           | outdated    |
+| MacroDirectory               | SidebarDirectory           | outdated    |
+| PlaylistDirectory            | SidebarDirectory           | outdated    |
+| SceneDirectory               | SidebarDirectory           | outdated    |
+| Settings                     | SidebarTab                 | outdated    |
+| FrameViewer                  | Application                | outdated    |
+| RollTableDirectory           | SidebarDirectory           | outdated    |
+| EntityCollection             | Collection                 | outdated    |
+| Compendium                   | Application                | outdated    |
+| EmbeddedEntity               |                            | outdated    |
 | Entity                       |                            | PR merged   |
 | Actors                       | EntityCollection           | PR merged   |
 | Actor                        | Entity                     | PR merged   |
-| ActorTokenHelpers            |                            |             |
-| CombatEncounters             | EntityCollection           |             |
+| ActorTokenHelpers            |                            | outdated    |
+| CombatEncounters             | EntityCollection           | outdated    |
 | Combat                       | Entity                     | PR merged   |
 | Folders                      | EntityCollection           | PR merged   |
 | Folder                       | Entity                     | PR merged   |
@@ -142,72 +146,72 @@ This page provides a list of all classes in the `foundry.js` API file and their 
 | RollTable                    | Entity                     | PR merged   |
 | Users                        | EntityCollection           | PR merged   |
 | User                         | Entity                     | PR merged   |
-| UserTargets                  | Set                        |             |
-| ActiveEffect                 | EmbeddedEntity             |             |
-| CanvasAnimation              |                            |             |
-| ControlIcon                  | PIXI.Container             |             |
-| TextureLoader                |                            |             |
-| MouseInteractionManager      |                            |             |
-| Quadtree                     |                            |             |
-| Ray                          |                            |             |
-| NormalizedRectangle          | PIXI.Rectangle             |             |
-| ResizeHandle                 | PIXI.Graphics              |             |
-| PointSource                  |                            |             |
-| PreciseText                  | PIXI.Text                  |             |
-| BackgroundLayer              | CanvasLayer                |             |
-| DrawingsLayer                | PlaceablesLayer            |             |
-| EffectsLayer                 | CanvasLayer                |             |
-| LightingLayer                | PlaceablesLayer            |             |
-| NotesLayer                   | PlaceablesLayer            |             |
-| SightLayer                   | CanvasLayer                |             |
-| SoundsLayer                  | PlaceablesLayer            |             |
-| TemplateLayer                | PlaceablesLayer            |             |
-| TilesLayer                   | PlaceablesLayer            |             |
-| TokenLayer                   | PlaceablesLayer            |             |
-| WallsLayer                   | PlaceablesLayer            |             |
-| Drawing                      | PlaceableObject            |             |
-| AmbientLight                 | PlaceableObject            |             |
-| Note                         | PlaceableObject            |             |
-| AmbientSound                 | PlaceableObject            |             |
-| MeasuredTemplate             | PlaceableObject            |             |
-| Tile                         | PlaceableObject            |             |
-| Token                        | PlaceableObject            |             |
-| Wall                         | PlaceableObject            |             |
-| AbstractBaseShader           | PIXI.Shader                |             |
-| StandardIlluminationShader   | AbstractBaseShader         |             |
-| StandardColorationShader     | AbstractBaseShader         |             |
-| TorchIlluminationShader      | StandardIlluminationShader |             |
-| TorchColorationShader        | StandardColorationShader   |             |
-| PulseIlluminationShader      | StandardIlluminationShader |             |
-| PulseColorationShader        | StandardColorationShader   |             |
-| EnergyFieldColorationShader  | StandardColorationShader   |             |
-| ChromaColorationShader       | StandardColorationShader   |             |
-| WaveIlluminationShader       | StandardIlluminationShader |             |
-| WaveColorationShader         | StandardColorationShader   |             |
-| FogColorationShader          | StandardColorationShader   |             |
-| SunburstIlluminationShader   | StandardIlluminationShader |             |
-| SunburstColorationShader     | StandardColorationShader   |             |
-| LightDomeColorationShader    | StandardColorationShader   |             |
-| EmanationColorationShader    | StandardColorationShader   |             |
-| GhostLightIlluminationShader | StandardIlluminationShader |             |
-| GhostLightColorationShader   | StandardColorationShader   |             |
-| HexaDomeColorationShader     | StandardColorationShader   |             |
-| RoilingIlluminationShader    | StandardIlluminationShader |             |
-| BlackHoleIlluminationShader  | StandardIlluminationShader |             |
-| Cursor                       | PIXI.Container             |             |
-| DoorControl                  | PIXI.Container             |             |
-| ControlsLayer                | CanvasLayer                |             |
-| Ruler                        | PIXI.Container             |             |
-| SpecialEffect                |                            |             |
-| AutumnLeavesWeatherEffect    | SpecialEffect              |             |
-| RainWeatherEffect            | SpecialEffect              |             |
-| SnowWeatherEffect            | SpecialEffect              |             |
+| UserTargets                  | Set                        | outdated    |
+| ActiveEffect                 | EmbeddedEntity             | outdated    |
+| CanvasAnimation              |                            | outdated    |
+| ControlIcon                  | PIXI.Container             | outdated    |
+| TextureLoader                |                            | outdated    |
+| MouseInteractionManager      |                            | outdated    |
+| Quadtree                     |                            | outdated    |
+| Ray                          |                            | outdated    |
+| NormalizedRectangle          | PIXI.Rectangle             | outdated    |
+| ResizeHandle                 | PIXI.Graphics              | outdated    |
+| PointSource                  |                            | outdated    |
+| PreciseText                  | PIXI.Text                  | outdated    |
+| BackgroundLayer              | CanvasLayer                | outdated    |
+| DrawingsLayer                | PlaceablesLayer            | outdated    |
+| EffectsLayer                 | CanvasLayer                | outdated    |
+| LightingLayer                | PlaceablesLayer            | outdated    |
+| NotesLayer                   | PlaceablesLayer            | outdated    |
+| SightLayer                   | CanvasLayer                | outdated    |
+| SoundsLayer                  | PlaceablesLayer            | outdated    |
+| TemplateLayer                | PlaceablesLayer            | outdated    |
+| TilesLayer                   | PlaceablesLayer            | outdated    |
+| TokenLayer                   | PlaceablesLayer            | outdated    |
+| WallsLayer                   | PlaceablesLayer            | outdated    |
+| Drawing                      | PlaceableObject            | outdated    |
+| AmbientLight                 | PlaceableObject            | outdated    |
+| Note                         | PlaceableObject            | outdated    |
+| AmbientSound                 | PlaceableObject            | outdated    |
+| MeasuredTemplate             | PlaceableObject            | outdated    |
+| Tile                         | PlaceableObject            | outdated    |
+| Token                        | PlaceableObject            | outdated    |
+| Wall                         | PlaceableObject            | outdated    |
+| AbstractBaseShader           | PIXI.Shader                | outdated    |
+| StandardIlluminationShader   | AbstractBaseShader         | outdated    |
+| StandardColorationShader     | AbstractBaseShader         | outdated    |
+| TorchIlluminationShader      | StandardIlluminationShader | outdated    |
+| TorchColorationShader        | StandardColorationShader   | outdated    |
+| PulseIlluminationShader      | StandardIlluminationShader | outdated    |
+| PulseColorationShader        | StandardColorationShader   | outdated    |
+| EnergyFieldColorationShader  | StandardColorationShader   | outdated    |
+| ChromaColorationShader       | StandardColorationShader   | outdated    |
+| WaveIlluminationShader       | StandardIlluminationShader | outdated    |
+| WaveColorationShader         | StandardColorationShader   | outdated    |
+| FogColorationShader          | StandardColorationShader   | outdated    |
+| SunburstIlluminationShader   | StandardIlluminationShader | outdated    |
+| SunburstColorationShader     | StandardColorationShader   | outdated    |
+| LightDomeColorationShader    | StandardColorationShader   | outdated    |
+| EmanationColorationShader    | StandardColorationShader   | outdated    |
+| GhostLightIlluminationShader | StandardIlluminationShader | outdated    |
+| GhostLightColorationShader   | StandardColorationShader   | outdated    |
+| HexaDomeColorationShader     | StandardColorationShader   | outdated    |
+| RoilingIlluminationShader    | StandardIlluminationShader | outdated    |
+| BlackHoleIlluminationShader  | StandardIlluminationShader | outdated    |
+| Cursor                       | PIXI.Container             | outdated    |
+| DoorControl                  | PIXI.Container             | outdated    |
+| ControlsLayer                | CanvasLayer                | outdated    |
+| Ruler                        | PIXI.Container             | outdated    |
+| SpecialEffect                |                            | outdated    |
+| AutumnLeavesWeatherEffect    | SpecialEffect              | outdated    |
+| RainWeatherEffect            | SpecialEffect              | outdated    |
+| SnowWeatherEffect            | SpecialEffect              | outdated    |
 | BaseGrid                     | PIXI.Container             | PR started  |
 | HexagonalGrid                | BaseGrid                   | PR started  |
 | GridHighlight                | PIXI.Graphics              | PR started  |
 | GridLayer                    | CanvasLayer                | PR started  |
-| SquareGrid                   | BaseGrid                   |             |
-| AVClient                     |                            |             |
-| AVMaster                     |                            |             |
-| AVSettings                   |                            |             |
-| EasyRTCClient                | AVClient                   |             |
+| SquareGrid                   | BaseGrid                   | outdated    |
+| AVClient                     |                            | outdated    |
+| AVMaster                     |                            | outdated    |
+| AVSettings                   |                            | outdated    |
+| EasyRTCClient                | AVClient                   | outdated    |
