@@ -2,4 +2,4 @@
 
 TypeScript type definitions for [Foundry Virtual Tabletop](https://foundryvtt.com/).
 
-This Wiki contains a few tips, tricks, and guidelines on how to work with the type definitions. If you are just starting out, first take a look at the README.md[https://github.com/League-of-Foundry-Developers/foundry-vtt-types/blob/foundry-0.8.x/README.md]. After that, the FAQ section for foundry 0.8.x might be of interest.
+This Wiki contains a few tips, tricks, and guidelines on how to work with the type definitions. If you are just starting out, first take a look at the [README.md](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/blob/foundry-0.8.x/README.md). After that, the FAQ section for foundry 0.8.x might be helpful.
