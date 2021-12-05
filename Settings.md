@@ -1,4 +1,4 @@
-There are two ways to introduce type checking for your package's ClientSettings with the 0.8.x type definitions.
+There are two ways to introduce type checking for your package's ClientSettings with the type definitions.
 
 ## Declaration Merging (recommended)
 
@@ -36,7 +36,7 @@ Produces the correct type checks when registering, setting, and getting the sett
 
 
 Some tests here demonstrate the technique:
-https://github.com/League-of-Foundry-Developers/foundry-vtt-types/blob/foundry-0.8.x/test-d/foundry/common/abstract/document.mjs.test-d.ts#L44
+https://github.com/League-of-Foundry-Developers/foundry-vtt-types/blob/main/test-d/foundry/common/abstract/document.mjs.test-d.ts#L44
 
 
 ## `ClientSettings.register` parameters
