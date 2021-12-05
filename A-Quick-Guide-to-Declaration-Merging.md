@@ -6,7 +6,7 @@ The official documentation is excellent and worth reading, but here's a basic gi
 
 ## 1. Identify a problem.
 
-Recently I ran into an incorrect type in the 0.7.9 branch of this project:
+A while ago, I ran into an incorrect type in the 0.7.9 branch of this project:
 ![image](https://user-images.githubusercontent.com/7644614/117750934-45667580-b1e2-11eb-8d44-701f0abd5b64.png)
 
 I know from looking at the data that `sheetData.results` here is an array, and thus must have `map` as a method. Looking closer you can tell that TS believes `sheetData.results` is typed as simply `Result` instead of `Result[]`. Time to patch that up.
