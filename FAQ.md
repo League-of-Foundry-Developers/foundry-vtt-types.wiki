@@ -52,7 +52,7 @@ Foundry VTT initializes these global variables right before the `'init'` hook ev
    ```
    If you don't care that much about safety, this is probably the most convenient solution
 
-**⚠️ If you use this method 3 or 4, be aware that the compiler won't help you if you try to access these variables before they are actually initialized, so you have to make sure yourself that this doesn't happen!**
+**⚠️ If you use this solution 3 or 4, be aware that the compiler won't help you if you try to access these variables before they are actually initialized, so you have to make sure yourself that this doesn't happen!**
 
 ## How do I create my own `FormApplication`?
 
