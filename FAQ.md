@@ -6,11 +6,11 @@
 
 ## How do I make the Foundry VTT Types recognize the data layout I have defined in my `template.json` file?
 
-Take a look at [[0.8.x] Actors and Items](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/%5B0.8.x%5D-Actors-and-Items) which includes detailed instructions regarding that.
+Take a look at [Actors and Items](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/Actors-and-Items) which includes detailed instructions regarding that.
 
 ## I'm using a custom document class, how do I make the Foundry VTT Types recognize that?
 
-Take a look at [[0.8.x] Custom Document Class Configuration](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/%5B0.8.x%5D-Custom-Document-Class-Configuration) which includes detailed instructions regarding that.
+Take a look at [Custom Document Class Configuration](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/Custom-Document-Class-Configuration) which includes detailed instructions regarding that.
 
 ## Why can't I access any properties on `game` / `canvas`?
 
@@ -50,4 +50,4 @@ Foundry VTT initializes these global variables right before the `'init'` hook ev
 
 ## How do I create my own `FormApplication`?
 
-Take a look at [[0.8.x] Creating custom FormApplications](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/%5B0.8.x%5D-Creating-custom-FormApplications).
+Take a look at [Creating custom FormApplications](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/Creating-custom-FormApplications).
