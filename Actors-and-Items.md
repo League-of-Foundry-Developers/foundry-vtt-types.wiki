@@ -2,7 +2,7 @@
 
 Using `foundry-vtt-types` for your system development allows you to easily get proper type checking for your `Actor` and `Item` classes, including their data models for both the source data and any derived data.
 
-In contrast to 0.7.x, this is not achieved by providing generic parameters. Instead, [declaration merging](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/A-Quick-Guide-to-Declaration-Merging) is used to inject your types to be used throughout the provided type definitions. This has the added benefit that the your types will automatically be used in a lot more places than before, which means less type assertions are needed on your end.
+To achieve this, [declaration merging](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/A-Quick-Guide-to-Declaration-Merging) is used to inject your types to be used throughout the provided type definitions. This has the added benefit that the your types will automatically be used in a lot more places than before, which means less type assertions are needed on your end.
 
 The process of configuring the correct types is exactly the same for both Item and Actor. It consists of 3 steps:
 
