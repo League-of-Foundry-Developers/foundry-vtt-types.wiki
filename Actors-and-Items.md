@@ -155,11 +155,11 @@ if(item.data.type === 'weapon') {
 }
 ```
 
-A complete example showcasing these 2 steps can also be seen in [item.test-d.ts](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/blob/foundry-0.8.x/test-d/foundry/foundry.js/clientDocuments/item.test-d.ts)
+A complete example showcasing these 2 steps can also be seen in [item.test-d.ts](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/blob/main/test-d/foundry/foundry.js/clientDocuments/item.test-d.ts)
 
 ### 3. Configuring a Custom Document Class
 
-Simply follow the instructions laid out in [[0.8.x] Custom Document Class Configuration](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/%5B0.8.x%5D-Custom-Document-Class-Configuration) to configure your custom (Item / Actor) class to be used.
+Simply follow the instructions laid out in [Custom Document Class Configuration](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/Custom-Document-Class-Configuration) to configure your custom (Item / Actor) class to be used.
 
 #### Example for Item
 
