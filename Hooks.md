@@ -90,7 +90,8 @@ The key name doesn't matter, only the value of the `location` tuple entry does. 
 
 ```typescript
 Hooks.on("error", (...args) => {
-  if (args[0] === "MyClass#myMethod") expectType<number>(args[2].foo);
+  if (args[0] === "MyClass#myMethod")
+    args[2].foo; // number
 });
 ```
 
