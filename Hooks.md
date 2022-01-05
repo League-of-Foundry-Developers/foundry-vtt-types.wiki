@@ -76,7 +76,7 @@ Extending the dynamic callback types is currently not possible.
 
 ## Registering custom `error` hook callback types (Foundry VTT V9+)
 
-You can register you own custom `error` hook callback parameters by [declaration merging](A-Quick-Guide-to-Declaration-Merging) into the interface `Hooks.ErrorCallbacksParameters` like so:
+You can register you own custom `error` hook callback parameters by [declaration merging](A-Quick-Guide-to-Declaration-Merging) into the interface `Hooks.ErrorCallbackParameters` like so:
 
 ```typescript
 declare namespace Hooks {
