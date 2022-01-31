@@ -46,7 +46,7 @@ Foundry VTT initializes these global variables right before the `'init'` hook ev
 
    game.i18n.localize('...'); // or whatever else you want to do with game, works fine now! :)
    ```
-4. IYou can automatically get the solution from 3. for _all_ global variable types by using the separate entry file `@league-of-foundry-developers/foundry-vtt-types/index-lenient` instead of `@league-of-foundry-developers/foundry-vtt-types` in your `tsconfig.json`:
+4. You can automatically get the solution from 3. for _all_ global variable types by using the separate entry file `@league-of-foundry-developers/foundry-vtt-types/index-lenient` instead of `@league-of-foundry-developers/foundry-vtt-types` in your `tsconfig.json`:
    ```json
    "types": ["@league-of-foundry-developers/foundry-vtt-types/index-lenient"]
    ```
