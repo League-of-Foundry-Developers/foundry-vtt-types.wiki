@@ -4,7 +4,7 @@ The type definitions for `FormApplication` are set in a way so that by default, 
 ```ts
 {
     object: {};
-    options: FormApplication.Options;
+    options: FormApplicationOptions;
     title: string;
 }
 ```
@@ -12,11 +12,11 @@ Obviously, that is not very helpful (it doesn't really make sense to manage an e
 
 ## Specifying a custom type for options
 
-In order to use a custom type for the options, simply provide the custom type as first generic parameter to `FormApplication` when extending it. Any such custom type must extend `FormApplication.Options`.
+In order to use a custom type for the options, simply provide the custom type as first generic parameter to `FormApplication` when extending it. Any such custom type must extend `FormApplicationOptions`.
 
 ### Example
 ```ts
-interface MyCustomOptions extends FormApplication.Options {
+interface MyCustomOptions extends FormApplicationOptions {
     someCustomOption?: number;
 }
 
