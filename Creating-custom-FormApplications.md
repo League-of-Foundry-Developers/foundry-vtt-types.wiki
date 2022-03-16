@@ -46,7 +46,7 @@ interface MyData {
     bar: number;
 }
 
-class MyFormApplication extends FormApplication<FormApplication.Options, MyData> {
+class MyFormApplication extends FormApplication<FormApplicationOptions, MyData> {
     getData(): MyData {
         return {
             foo: "some string",
@@ -73,7 +73,7 @@ interface MyManagedObject {
     baz: number;
 }
 
-class MyFormApplication extends FormApplication<FormApplication.Options, any, MyManagedObject> {
+class MyFormApplication extends FormApplication<FormApplicationOptions, any, MyManagedObject> {
     protected async _updateObject(event: Event, formData?: object): Promise<void> {
         // properly update the managed object
     }
@@ -85,7 +85,7 @@ const myFormApplication = new MyFormApplication({ baz: 42 });
 
 ```ts
 
-interface MyCustomOptions extends FormApplication.Options {
+interface MyCustomOptions extends FormApplicationOptions {
     someCustomOption?: boolean;
 }
 
