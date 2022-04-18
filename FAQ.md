@@ -3,6 +3,7 @@
 - [I'm using a custom document class, how do I make the Foundry VTT Types recognize that?](#im-using-a-custom-document-class-how-do-i-make-the-foundry-vtt-types-recognize-that)
 - [Why can't I access any properties on `game` / `canvas`?](#why-cant-i-access-any-properties-on-game--canvas)
 - [How do I create my own `FormApplication`?](#how-do-i-create-my-own-formapplication)
+- [I am using `npm 6` or `yarn` and getting compile errors related to `@pixi/smooth-graphics`](#i-am-using-npm-6-or-yarn-and-getting-compile-errors-related-to-pixismooth-graphics)
 
 ## How do I make the Foundry VTT Types recognize the data layout I have defined in my `template.json` file?
 
@@ -57,3 +58,17 @@ Foundry VTT initializes these global variables right before the `'init'` hook ev
 ## How do I create my own `FormApplication`?
 
 Take a look at [Creating custom FormApplications](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/Creating-custom-FormApplications).
+
+## I am using `npm 6` or `yarn` and getting compile errors related to `@pixi/smooth-graphics`
+
+This is most likely related to some peer dependencies missing, as peer dependencies are not installed automatically by `yarn` and `npm 6` (`npm >= 7` _does_ install them automatically). To solve the problem, simply add the missing dependencies to your `devDependencies`:
+```json
+"@pixi/constants": "6.2.1",
+"@pixi/core": "6.2.1",
+"@pixi/display": "6.2.1",
+"@pixi/graphics": "6.2.1",
+"@pixi/math": "6.2.1",
+"@pixi/runner": "6.2.1",
+"@pixi/settings": "6.2.1",
+"@pixi/utils": "6.2.1",
+```
