@@ -28,7 +28,7 @@ Foundry VTT initializes these global variables right before the `'init'` hook ev
 2. It is cumbersome to do this at every place where you want to access these variables. A solution for that is to create a wrapper around the variable you want to access, do the type guarding in there, and then just use the wrapper in the rest of your code instead of using the variable directly:
    ```ts
    function getGame(): Game {
-     if(!(game instance of Game)) {
+     if(!(game instanceof Game)) {
        throw new Error('game is not initialized yet!');
      }
      return game;
